@@ -1,0 +1,29 @@
+
+.wrap.data-v-5511cfa9 { padding: 20rpx;
+}
+.order-head.data-v-5511cfa9 {
+  background: linear-gradient(180deg, #fff8fc 0%, #ffffff 100%);
+}
+.meta-row.data-v-5511cfa9 {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 12rpx;
+  gap: 18rpx;
+}
+.label.data-v-5511cfa9 { color: #987e8f;
+}
+.value.data-v-5511cfa9 { color: #5f4958; text-align: right;
+}
+.order-image.data-v-5511cfa9, .dish-image.data-v-5511cfa9 {
+  margin-top: 14rpx;
+  width: 100%;
+  height: 260rpx;
+  border-radius: 16rpx;
+  background: #ffeef5;
+}
+.dish-name.data-v-5511cfa9 {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #ff4e90;
+}

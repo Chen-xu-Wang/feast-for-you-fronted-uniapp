@@ -1,0 +1,24 @@
+
+page {
+  background: #fff6fb;
+  color: #473b45;
+  font-size: 28rpx;
+}
+.card {
+  background: #ffffff;
+  border-radius: 20rpx;
+  padding: 24rpx;
+  margin: 20rpx;
+  box-shadow: 0 8rpx 20rpx rgba(255, 94, 148, 0.08);
+}
+.title {
+  font-size: 34rpx;
+  font-weight: 600;
+  color: #ff5e94;
+}
+.btn-primary {
+  background: linear-gradient(90deg, #ff7fac, #ff5e94);
+  color: #fff;
+  border-radius: 999rpx;
+}
+page{--status-bar-height:25px;--top-window-height:0px;--window-top:0px;--window-bottom:0px;--window-left:0px;--window-right:0px;--window-magin:0px}[data-c-h="true"]{display: none !important;}

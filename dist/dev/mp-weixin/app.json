@@ -1,0 +1,44 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/auth/login",
+    "pages/dish/index",
+    "pages/order/index",
+    "pages/order/detail",
+    "pages/diary/index",
+    "pages/profile/index"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#fff6fb",
+    "backgroundColor": "#fff6fb"
+  },
+  "tabBar": {
+    "color": "#8f7b87",
+    "selectedColor": "#ff5e94",
+    "backgroundColor": "#fff6fb",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/dish/index",
+        "text": "菜品"
+      },
+      {
+        "pagePath": "pages/order/index",
+        "text": "订单"
+      },
+      {
+        "pagePath": "pages/diary/index",
+        "text": "日记"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

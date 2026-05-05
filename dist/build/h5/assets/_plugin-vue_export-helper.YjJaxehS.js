@@ -1,0 +1,1 @@
+import{s as n,g as s,L as t}from"./index-6AxKe9jI.js";const o="ffy_token",f="ffy_user",r="ffy_user_id";function c(s,t){s&&n(o,s),t&&(n(f,t),t.id&&n(r,t.id))}function u(){t(o),t(f),t(r)}function a(){return s(o)||""}function i(){return s(r)||null}const e=(n,s)=>{const t=n.__vccOpts||n;for(const[o,f]of s)t[o]=f;return t};export{e as _,a,u as c,i as g,c as s};

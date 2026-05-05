@@ -1,0 +1,16 @@
+
+.wrap.data-v-a4b7abaf { padding: 20rpx;
+}
+.ipt.data-v-a4b7abaf {
+  background: #fff6fb;
+  border: 1px solid #ffd4e6;
+  border-radius: 14rpx;
+  margin-top: 12rpx;
+  padding: 16rpx;
+}
+.item-title.data-v-a4b7abaf { font-size: 30rpx; color: #ff4e90; font-weight: 600;
+}
+.row.data-v-a4b7abaf { display: flex; gap: 12rpx; margin-top: 12rpx;
+}
+.tip.data-v-a4b7abaf { color: #9a7d90;
+}

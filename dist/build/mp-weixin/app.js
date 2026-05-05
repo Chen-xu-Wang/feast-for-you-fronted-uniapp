@@ -1,0 +1,1 @@
+"use strict";Object.defineProperty(exports,Symbol.toStringTag,{value:"Module"});const e=require("./common/vendor.js"),o=require("./utils/i18n.js");Math;const t={onLaunch(){console.log("Feast For You miniapp launched"),o.applyTabBarLocale()}};function p(){return{app:e.createSSRApp(t)}}p().app.mount("#app"),exports.createApp=p;

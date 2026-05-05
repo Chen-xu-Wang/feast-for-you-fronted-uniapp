@@ -1,0 +1,16 @@
+
+.wrap.data-v-2c5296db { padding: 20rpx;
+}
+.hero.data-v-2c5296db { display: flex; flex-direction: column; gap: 12rpx;
+}
+.subtitle.data-v-2c5296db { color: #9a7d90; font-size: 26rpx;
+}
+.nav-grid.data-v-2c5296db { display: grid; grid-template-columns: 1fr 1fr; gap: 20rpx;
+}
+.nav-btn.data-v-2c5296db {
+  background: #ffe9f3;
+  color: #ff4e90;
+  border: none;
+  border-radius: 18rpx;
+  font-size: 28rpx;
+}

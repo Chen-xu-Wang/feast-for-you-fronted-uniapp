@@ -1,0 +1,14 @@
+
+.wrap.data-v-6c56cc25 { padding: 20rpx;
+}
+.ipt.data-v-6c56cc25 {
+  background: #fff6fb;
+  border: 1px solid #ffd4e6;
+  border-radius: 14rpx;
+  margin-top: 18rpx;
+  padding: 18rpx;
+}
+.row.data-v-6c56cc25 { display: grid; grid-template-columns: 1fr 1fr; gap: 20rpx; margin: 20rpx 0;
+}
+.tip.data-v-6c56cc25 { color: #9a7d90; font-size: 24rpx;
+}

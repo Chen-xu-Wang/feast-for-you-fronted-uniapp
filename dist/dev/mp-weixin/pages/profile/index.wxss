@@ -1,0 +1,81 @@
+
+.wrap.data-v-f97f9319 { padding: 20rpx;
+}
+.profile-card.data-v-f97f9319 {
+  background: linear-gradient(180deg, #fff7fb 0%, #ffffff 100%);
+}
+.profile-list.data-v-f97f9319 {
+  margin-top: 10rpx;
+  border-radius: 16rpx;
+  background: #fff0f7;
+  padding: 8rpx 20rpx;
+}
+.profile-row.data-v-f97f9319 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0;
+  border-bottom: 1px solid #ffdceb;
+}
+.profile-row.data-v-f97f9319:last-child { border-bottom: none;
+}
+.label.data-v-f97f9319 { color: #9a7d90;
+}
+.value.data-v-f97f9319 { color: #5e4555; font-weight: 600; max-width: 65%; text-align: right;
+}
+.action-row.data-v-f97f9319 { display: flex; gap: 16rpx; margin-top: 18rpx;
+}
+.relation-card.data-v-f97f9319 {
+  border-radius: 24rpx;
+  border: 2rpx solid transparent;
+}
+.relation-card.bound.data-v-f97f9319 {
+  background: linear-gradient(135deg, #ffe4f0 0%, #fff8fc 100%);
+  border-color: #ffc8df;
+}
+.relation-card.unbound.data-v-f97f9319 {
+  background: linear-gradient(135deg, #fff1f7 0%, #fff 100%);
+  border-color: #ffe1ee;
+}
+.relation-main.data-v-f97f9319 { display: flex; flex-direction: column; gap: 8rpx; margin-top: 8rpx;
+}
+.emoji.data-v-f97f9319 { font-size: 56rpx;
+}
+.headline.data-v-f97f9319 { font-size: 34rpx; color: #e84386; font-weight: 700;
+}
+.desc.data-v-f97f9319 { color: #8f7083;
+}
+.meta.data-v-f97f9319 { color: #a18295; font-size: 24rpx;
+}
+.ipt.data-v-f97f9319 {
+  background: #fff6fb;
+  border: 1px solid #ffd4e6;
+  border-radius: 14rpx;
+  margin-top: 12rpx;
+  padding: 16rpx;
+}
+.list-item.data-v-f97f9319 {
+  margin-top: 14rpx;
+  padding: 16rpx;
+  background: #fff7fb;
+  border-radius: 16rpx;
+  border: 1px solid #ffd9e9;
+}
+.req-title.data-v-f97f9319 { color: #e84386; font-weight: 700; margin-bottom: 8rpx;
+}
+.req-desc.data-v-f97f9319 { display: block; color: #876d7e; margin-top: 4rpx;
+}
+.row.data-v-f97f9319 { display: flex; gap: 12rpx; margin-top: 8rpx;
+}
+.mini-love.data-v-f97f9319 { color: #e84386; border-color: #ffb8d5;
+}
+.danger.data-v-f97f9319 { background: #ffdae8; color: #d9367e;
+}
+.empty.data-v-f97f9319 {
+  margin-top: 12rpx;
+  background: #fff6fb;
+  color: #aa8a9d;
+  border-radius: 12rpx;
+  padding: 18rpx;
+  text-align: center;
+}

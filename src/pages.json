@@ -1,0 +1,28 @@
+{
+  "pages": [
+    { "path": "pages/home/index", "style": { "navigationBarTitleText": "恋爱点单" } },
+    { "path": "pages/auth/login", "style": { "navigationBarTitleText": "登录注册" } },
+    { "path": "pages/dish/index", "style": { "navigationBarTitleText": "菜品心动库" } },
+    { "path": "pages/order/index", "style": { "navigationBarTitleText": "订单计划" } },
+    { "path": "pages/order/detail", "style": { "navigationBarTitleText": "订单详情" } },
+    { "path": "pages/diary/index", "style": { "navigationBarTitleText": "恋爱日记" } },
+    { "path": "pages/profile/index", "style": { "navigationBarTitleText": "个人中心" } }
+  ],
+  "tabBar": {
+    "color": "#8f7b87",
+    "selectedColor": "#ff5e94",
+    "backgroundColor": "#fff6fb",
+    "list": [
+      { "pagePath": "pages/home/index", "text": "首页", "iconPath": "static/tabbar/home.png", "selectedIconPath": "static/tabbar/home-active.png" },
+      { "pagePath": "pages/dish/index", "text": "菜品", "iconPath": "static/tabbar/dish.png", "selectedIconPath": "static/tabbar/dish-active.png" },
+      { "pagePath": "pages/order/index", "text": "订单", "iconPath": "static/tabbar/order.png", "selectedIconPath": "static/tabbar/order-active.png" },
+      { "pagePath": "pages/diary/index", "text": "日记", "iconPath": "static/tabbar/diary.png", "selectedIconPath": "static/tabbar/diary-active.png" },
+      { "pagePath": "pages/profile/index", "text": "我的", "iconPath": "static/tabbar/profile.png", "selectedIconPath": "static/tabbar/profile-active.png" }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#fff6fb",
+    "backgroundColor": "#fff6fb"
+  }
+}
